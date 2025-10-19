@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django specific
+*.log
+*.pot
+*.pyc
+db.sqlite3
+media/
+staticfiles/
+
+# If you use collectstatic to gather static files
+/static/
+
+# Environment variables
+.env
+
+# Virtual environment
+venv/
+
+# IDE / Editor specific
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Migrations cache (optional, uncomment if needed)
+# */migrations/*.pyc
+# */migrations/__pycache__/
+
+# If using VSCode + dev containers or Docker
+.devcontainer/
+*.code-workspace
+docker-compose.override.yml
